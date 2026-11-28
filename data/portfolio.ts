@@ -6,15 +6,17 @@ export const portfolioContent: PortfolioContent = {
     firstName: "Amir.H",
     lastName: "Attarnia",
     role: "Full Stack Developer",
-    description: "",
+    description:
+      "I build full stack web applications, including team tools, e-commerce experiences, and online marketplaces. My work spans responsive interfaces, backend services, and API integrations.",
     availability: "Available for new projects",
     email: "amirattarnia7@gmail.com",
     portrait: { src: "/img/face.webp", alt: "Amir.H Attarnia" },
     phone: "+989934904062",
     whatsapp: "+989934904062",
-    siteUrl: "",
-    seoTitle: "",
-    seoDescription: "",
+    siteUrl: "https://attarnia.com",
+    seoTitle: "Amir.H Attarnia — Full Stack Developer",
+    seoDescription:
+      "Amir.H Attarnia is a full stack developer building web applications, e-commerce experiences, and online marketplaces. Explore selected projects and get in touch about a web project.",
     socials: [
       { name: "GitHub", href: "https://github.com/amir-hossein13/" },
       { name: "LinkedIn", href: "https://www.linkedin.com/in/amirhossein-attarnia/" },
@@ -33,7 +35,7 @@ export const portfolioContent: PortfolioContent = {
       url: "https://standup-io.vercel.app/",
       published: true,
       description:
-        "A team workspace for asynchronous stand-ups, progress updates, and AI-generated summaries. Managers get a single dashboard with everyone's updates and a clear overview of the team's progress.",
+        "A team workspace for asynchronous stand-ups, progress updates, and AI-generated summaries. The dashboard brings team updates together so managers can review progress in one place.",
     },
     {
       id: "omdehforoosh",
@@ -45,7 +47,7 @@ export const portfolioContent: PortfolioContent = {
       url: "https://omdehforoosh.com/",
       published: true,
       description:
-        "An e-commerce storefront for browsing and buying personal-care, beauty, and health products.",
+        "An e-commerce storefront for personal-care, beauty, and health products, with product browsing and online purchasing.",
     },
     {
       id: "hatef",
@@ -57,7 +59,7 @@ export const portfolioContent: PortfolioContent = {
       url: "https://hatef-project-v2.vercel.app/",
       published: true,
       description:
-        "A platform for sourcing industrial metals and alloys, with product categories, technical specifications, and quote requests.",
+        "An industrial sourcing platform for metals and alloys. Visitors can browse product categories, review technical specifications, and request a quote.",
     },
     {
       id: "khoodro24",
@@ -68,7 +70,8 @@ export const portfolioContent: PortfolioContent = {
       image: "/projects/khoodro24.png",
       url: "https://khoodro24.com/",
       published: true,
-      description: "An automotive marketplace for browsing vehicles and exploring cars for sale.",
+      description:
+        "An automotive marketplace for browsing vehicle listings and exploring cars available for sale.",
     },
   ],
   experience: [
@@ -111,4 +114,4 @@ export const portfolioContent: PortfolioContent = {
 };
 
 // Keep this date in sync when changing content; used by the sitemap and structured data.
-export const portfolioUpdatedAt = "2026-10-20T00:00:00.000Z";
+export const portfolioUpdatedAt = "2026-11-28T00:00:00.000Z";

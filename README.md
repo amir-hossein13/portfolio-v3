@@ -47,7 +47,7 @@ Remove any old `PORTFOLIO_DATA_DIR` setting: it is no longer used. No filesystem
 
 ## Search engine setup — when your domain is ready
 
-Set `profile.siteUrl` in `data/portfolio.ts` to the public origin, or set `PORTFOLIO_ORIGIN` in the deployment environment (takes precedence), then rebuild. Leave this empty until your production URL is chosen, as requested. Until a non-local origin is configured, indexing stays disabled and the sitemap is empty.
+The production origin is `https://attarnia.com`, configured in `profile.siteUrl` in `data/portfolio.ts`. `PORTFOLIO_ORIGIN` in the deployment environment takes precedence if set. With a public origin configured, indexing is enabled and the sitemap lists the English and Arabic pages. After deployment, verify the domain in Search Console and submit `/sitemap.xml`.
 
 SEO includes server-rendered HTML, canonical and English/Arabic alternate links, localized titles and descriptions, Open Graph/X cards, an automatically generated 1200×630 sharing image, Person/ProfilePage/WebSite JSON-LD, `/robots.txt`, and `/sitemap.xml`. Once a domain is set, the sitemap includes both language pages and published images, not hash fragments or external project websites. Customize `profile.seoTitle` and `profile.seoDescription` if needed; otherwise they are derived from your profile.
 

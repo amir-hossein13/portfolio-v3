@@ -109,7 +109,7 @@ html[lang="ar"] :is(h2, h3) {
   html {
     min-width: 0;
     overflow-x: clip;
-    scroll-behavior: auto;
+    scroll-behavior: smooth;
     background: var(--color-canvas);
   }
 
