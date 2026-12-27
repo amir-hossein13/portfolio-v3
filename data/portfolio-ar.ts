@@ -47,7 +47,27 @@ export const arabicPortfolioContent: PortfolioContent = {
     availability: "متاح لمشاريع جديدة",
     seoTitle: "Amir.H Attarnia — مطوّر ويب متكامل",
     seoDescription:
-      "تعرّف على أعمال وخدمات وخبرة Amir.H Attarnia في تطوير تطبيقات الويب المتكاملة. تواصل معي لمناقشة مشروعك القادم.",
+      "Amirhossein (Amir.H) Attarnia مطوّر ويب متكامل يبني تطبيقات ويب ومتاجر إلكترونية وأسواقًا إلكترونية باستخدام Next.js وReact وTypeScript. تعرّف على أعماله وخدماته.",
+    knowsAbout: [
+      "تطوير تطبيقات الويب المتكاملة",
+      "تطوير الواجهات الأمامية",
+      "تطوير الأنظمة الخلفية",
+      "تكامل واجهات API",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "تطوير المتاجر الإلكترونية",
+      "الأسواق الإلكترونية",
+    ],
+    seoKeywords: [
+      "Amirhossein Attarnia",
+      "Amir.H Attarnia",
+      "مطوّر ويب متكامل",
+      "مطوّر Next.js",
+      "مطوّر React",
+      "مطوّر TypeScript",
+      "تطوير متاجر إلكترونية",
+    ],
   },
   projects: portfolioContent.projects.map((project) => ({ ...project, ...projects[project.id] })),
   experience: portfolioContent.experience.map((entry) =>
