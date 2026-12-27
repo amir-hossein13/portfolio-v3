@@ -45,6 +45,7 @@ export function portfolioMetadata(profile: Profile, locale: Locale = "en"): Meta
   return {
     title,
     description,
+    ...(profile.seoKeywords?.length ? { keywords: profile.seoKeywords } : {}),
     applicationName: `${name} Portfolio`,
     authors: [{ name, ...(origin ? { url: origin } : {}) }],
     creator: name,
@@ -107,7 +108,9 @@ export function portfolioStructuredData(
         "@type": "Person",
         "@id": personId,
         name,
+        ...(profile.alternateNames?.length ? { alternateName: profile.alternateNames } : {}),
         jobTitle: profile.role,
+        ...(profile.knowsAbout?.length ? { knowsAbout: profile.knowsAbout } : {}),
         ...(origin ? { url: `${origin}/` } : {}),
         ...(profile.description ? { description: profile.description } : {}),
         ...(profile.email ? { email: profile.email } : {}),

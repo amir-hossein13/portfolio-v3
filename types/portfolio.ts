@@ -19,6 +19,9 @@ export interface Profile {
   siteUrl: string;
   seoTitle: string;
   seoDescription: string;
+  alternateNames?: string[];
+  knowsAbout?: string[];
+  seoKeywords?: string[];
   portrait: { src: string; alt: string };
   socials: SocialProfile[];
 }
